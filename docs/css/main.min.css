@@ -1,0 +1,307 @@
+@font-face {
+  font-family: Roboto;
+  font-display: swap;
+  src: url("../fonts/Roboto-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: Roboto;
+  font-display: swap;
+  src: url("../fonts/Roboto-Italic.woff2") format("woff2");
+  font-weight: undefined;
+  font-style: italic;
+}
+@font-face {
+  font-family: Roboto;
+  font-display: swap;
+  src: url("../fonts/Roboto-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: Roboto;
+  font-display: swap;
+  src: url("../fonts/Roboto-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+/*-------------------------------------------------------------------------------------------------------------------------
+EXTRA
+--------------------------------------------------------------------------------------------------------------------------*/
+.weblegko-container {
+  margin-inline: auto;
+  max-inline-size: 1280px;
+  padding-inline: 15px;
+}
+
+/*-------------------------------------------------------------------------------------------------------------------------
+CALLORIE CALCULATOR
+--------------------------------------------------------------------------------------------------------------------------*/
+.calorie-calculator {
+  --font-main: "Roboto", sans-serif;
+  --font-title: "Roboto", sans-serif;
+  --accent: rgb(76, 175, 80);
+  --bg: rgb(249, 246, 231);
+  --scrollbar: gray;
+  --scrollbar-track: gray;
+  --scrollbar-thumb: var(--accent);
+  min-inline-size: 280px;
+  max-inline-size: 1280px;
+  font-family: var(--font-main);
+  margin-inline: auto;
+  /* ------------------------------------------------------------------------------------------------------------------------------
+  RESET
+  --------------------------------------------------------------------------------------------------------------------------------*/
+  /* ------------------------------------------------------------------------------------------------------------------------------
+  MAIN STYLES
+  --------------------------------------------------------------------------------------------------------------------------------*/
+}
+.calorie-calculator * {
+  margin: 0;
+  border: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+.calorie-calculator *, .calorie-calculator *::before, .calorie-calculator *::after {
+  box-sizing: border-box;
+}
+.calorie-calculator *:focus, .calorie-calculator *:active {
+  outline: none;
+}
+.calorie-calculator nav,
+.calorie-calculator footer,
+.calorie-calculator header,
+.calorie-calculator aside {
+  display: block;
+}
+.calorie-calculator html,
+.calorie-calculator body {
+  inline-size: 100%;
+  block-size: 100%;
+}
+.calorie-calculator body {
+  overscroll-behavior: none;
+  text-rendering: optimizelegibility;
+  text-size-adjust: 100%;
+  font-size: 1rem;
+  font-weight: 400;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+}
+.calorie-calculator input,
+.calorie-calculator button,
+.calorie-calculator textarea {
+  font-family: inherit;
+}
+.calorie-calculator input::-ms-clear {
+  display: none;
+}
+.calorie-calculator input[type=number] {
+  appearance: textfield;
+}
+.calorie-calculator input[type=number]::-webkit-outer-spin-button, .calorie-calculator input[type=number]::-webkit-inner-spin-button {
+  appearance: none;
+}
+.calorie-calculator button {
+  cursor: pointer;
+  user-select: none;
+  background-color: transparent;
+}
+.calorie-calculator button::-moz-focus-inner {
+  border: 0;
+  padding: 0;
+}
+.calorie-calculator a {
+  user-select: none;
+  text-decoration: none;
+}
+.calorie-calculator a:hover {
+  text-decoration: none;
+}
+.calorie-calculator a:focus, .calorie-calculator a:active {
+  outline: none;
+}
+.calorie-calculator a:visited {
+  text-decoration: none;
+}
+.calorie-calculator ul,
+.calorie-calculator li {
+  list-style: none;
+}
+.calorie-calculator img {
+  vertical-align: top;
+}
+.calorie-calculator h1,
+.calorie-calculator h2,
+.calorie-calculator h3,
+.calorie-calculator h4,
+.calorie-calculator h5,
+.calorie-calculator h6 {
+  font-size: inherit;
+  font-weight: 400;
+}
+.calorie-calculator sup {
+  color: inherit;
+}
+.calorie-calculator h2.calorie-calculator-title {
+  font-family: inherit;
+  font-weight: 100;
+  font-size: 2rem;
+  line-height: 120%;
+  margin-bottom: 2.5rem;
+}
+@media (max-width: 440px) {
+  .calorie-calculator h2.calorie-calculator-title {
+    font-size: 1.75rem;
+    margin-bottom: 1.25rem;
+  }
+}
+.calorie-calculator-container {
+  padding: 2.5rem;
+  background-color: var(--bg);
+  border: 3px solid #ede9d3;
+}
+@media (max-width: 440px) {
+  .calorie-calculator-container {
+    padding: 1.25rem 0.9375rem;
+  }
+}
+.calorie-calculator-form > p {
+  font-weight: 100;
+  font-style: italic;
+  font-size: 1rem;
+  color: rgb(68, 68, 68);
+  margin-bottom: 2.5rem;
+}
+@media (max-width: 768px) {
+  .calorie-calculator-form > p {
+    margin-bottom: 1.25rem;
+  }
+}
+.calorie-calculator-form .form-group {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 1.25rem;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+@media (max-width: 440px) {
+  .calorie-calculator-form .form-group {
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+    gap: 0.3125rem;
+  }
+}
+.calorie-calculator-form .form-group p.calorie-strong,
+.calorie-calculator-form .form-group label {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 150%;
+  color: rgb(67, 73, 76);
+}
+@media (max-width: 440px) {
+  .calorie-calculator-form .form-group p.calorie-strong,
+  .calorie-calculator-form .form-group label {
+    font-size: 0.875rem;
+  }
+}
+.calorie-calculator-form .form-group input,
+.calorie-calculator-form .form-group select {
+  padding: 0.3125rem 0.625rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #222;
+  background-color: #fff;
+  -webkit-background-clip: padding-box;
+  background-clip: padding-box;
+  transition: border-color 0.15s ease-in-out;
+}
+.calorie-calculator-form .form-group input[type=number] {
+  width: 50%;
+}
+.calorie-calculator-form .form-group input[type=number]:focus {
+  outline: 1px solid blue;
+}
+@media (max-width: 768px) {
+  .calorie-calculator-form .form-group input[type=number] {
+    width: 100%;
+  }
+}
+.calorie-calculator-form .form-group select {
+  width: 100%;
+}
+.calorie-calculator-form .form-group select:focus {
+  outline: 1px solid orange;
+}
+@media (max-width: 440px) {
+  .calorie-calculator-form .form-group select {
+    font-size: 0.875rem;
+  }
+}
+.calorie-calculator-form .form-actions {
+  display: inline-flex;
+  flex-direction: row;
+  gap: 1.25rem;
+  padding-top: 0.625rem;
+}
+.calorie-calculator-form .form-actions button,
+.calorie-calculator-form .form-actions input[type=button],
+.calorie-calculator-form .form-actions input[type=submit] {
+  display: inline-block;
+  background: #4caf50;
+  border: solid 1px #688586;
+  border-radius: 3px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 100%;
+  min-height: 2.125rem;
+  padding-inline: 0.625rem;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+.calorie-calculator-form .form-actions button:hover,
+.calorie-calculator-form .form-actions input[type=button]:hover,
+.calorie-calculator-form .form-actions input[type=submit]:hover {
+  opacity: 0.85;
+}
+.calorie-calculator-form .gender-options,
+.calorie-calculator-form .goal-options {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 0.3125rem;
+}
+.calorie-calculator .calculation-result-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 1.875rem;
+  color: rgb(68, 68, 68);
+  padding-top: 3.125rem;
+  padding-bottom: 1.25rem;
+}
+@media (max-width: 440px) {
+  .calorie-calculator .calculation-result-inner {
+    gap: 0.9375rem;
+  }
+}
+.calorie-calculator .calculation-result-inner h3 {
+  font-size: ren(15);
+  font-weight: 700;
+  line-height: 120%;
+}
+@media (max-width: 440px) {
+  .calorie-calculator .calculation-result-inner h3 {
+    font-size: 0.875rem;
+  }
+}
+.calorie-calculator .calculation-result-inner p {
+  font-size: ren(15);
+  font-weight: 400;
+  line-height: 120%;
+}
+@media (max-width: 440px) {
+  .calorie-calculator .calculation-result-inner p {
+    font-size: 0.875rem;
+  }
+}
+/*# sourceMappingURL=main.min.css.map */
